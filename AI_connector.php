@@ -1,6 +1,7 @@
 <?php
 namespace Pandario\Handlers;
 use Pandario\DbHelper;
+
 class AIHandler {
     private $_db;
 
@@ -98,3 +99,4 @@ class AIHandler {
     }
 
 }
+
