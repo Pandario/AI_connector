@@ -1,4 +1,6 @@
 <?php
+namespace Pandario\Handlers;
+use Pandario\DbHelper;
 class AIHandler {
     private $_db;
 
@@ -94,4 +96,5 @@ class AIHandler {
         $this->_db->setSQL("UPDATE `something` SET `prompt` = ? WHERE `id` = ?");
         $this->_db->updateRecord([$text, (int)$row['id']]);
     }
+
 }
